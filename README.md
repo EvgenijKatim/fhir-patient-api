@@ -35,6 +35,7 @@ fhir-patient-api/
 │   └── test_api.py        # тесты API
 ├── .github/workflows/     # непрерывная интеграция (CI)
 ├── .gitignore
+├── CONTRIBUTING.md        # процесс внесения изменений и работа с PR
 ├── LICENSE
 └── README.md
 ```
